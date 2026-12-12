@@ -3,8 +3,9 @@ name: Sync LeetCode submissions
 on:
   workflow_dispatch:
   schedule:
-    # Runs daily at 12:30 AM IST.
-    - cron: "0 19 * * *"
+    # Runs daily at 12:42 AM IST.
+    # - cron: "0 19 * * *"
+    - cron: "12 19 * * *"
 
 permissions:
   contents: read
